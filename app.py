@@ -3,7 +3,7 @@ from flask import Flask
 app = Flask(__name__)
 
 def read_html_file(filename):
-    """Читает HTML‑файл и возвращает его содержимое."""
+    """ Читает HTML‑файл и возвращает его содержимое."""
     try:
         with open(filename, 'r', encoding='utf-8') as file:
             return file.read()
